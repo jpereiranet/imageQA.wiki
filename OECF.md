@@ -6,7 +6,8 @@ Al contrario que la evaluación de Delta-e. la OECF solo se hace sobre los parch
 
 Las métricas implementadas se han expresado de la siguiente manera:
 
-* **OECF**: representa la transferencia de todo en relación a la referencia aportada en el documento de referencia. El eje Y viene expresado en la Luma normalizada en tantos por cien.
+* **OECF**: representa la transferencia de todo en relación a la referencia aportada en el documento de referencia. El eje Y viene expresado Cv (Counts Value) normalizada en tantos por cien. Esta relación no está afectada por el perfil de color.
+* **L-OECF**: representa la transferencia de tono donde el eje Y es la Claridad (L*). Es de utilidad cuando se evalúa el rendimiento de un perfil de color.
 * **RGB**: Se muestra de forma gráfica el promedio para cada muestra por cada canal R, G  y B de forma que podamos discernir el equilibrio de canales para cada muestra
 * **RED, GREEN y BLUE** muestran la OECF para cada canal en comparación a su referencia. El eje Y se expresa en CV o Count Values para 8 bits (0-255 unidades)
 * **DEV**: expresa el error de exposición en términos de EV, es decir, cuanto error hemos cometido en la exposición (relación entre cámara y procesado) al generar la imagen. En una imagen, donde no hay curvas de tono aplicadas, todas las muestras deben tener un error aproximado, en imágenes con curvas de tono, las altas luces y sombras presentaran errores dispares.
