@@ -1,5 +1,3 @@
-# OECF
-
 La métrica OECF (Opto Electronic Conversion Function) nos habla de la pertinencia de la transferencia de tono, entre la escena (nuestra carta) y la imagen, y evalúa si cada zona de la imagen (altas luces, medias luces y sombras) están en su lugar.
 
 La OECF nos permite realizar estimaciones sobre la pertinencia de la exposición en cámara, presencia de curvas introducidas durante el procesado de imagen o evaluar la neutralidad, o equilibrio entre los diferentes canales RGB.
