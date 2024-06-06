@@ -1,5 +1,3 @@
-# Delta-e
-
 A través de las métricas Delta-e estimamos la diferencia entre dos colores, es decir, la diferencia entre un color de muestra, tomado de nuestra imagen, y un color de referencia tomado de un documento (documento de referencia en formato CGATS) que describe la colorimetría de nuestra carta de color.
 
 De esta forma, tras fotografiar una carta de color, con su colorimetría conocida como puede ser una carta de la familia Colorchecker, y someterla a un flujo de trabajo particular, podemos estimar fácilmente la diferencia del color entre la realidad su representación digital.
